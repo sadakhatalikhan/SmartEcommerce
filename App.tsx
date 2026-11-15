@@ -5,14 +5,13 @@ import AppSafeView from './src/components/views/AppSafeView';
 import FlashMessage, { showMessage } from 'react-native-flash-message';
 import AppButton from './src/components/buttons/AppButton';
 import AppTextInput from './src/components/inputs/AppTextInput';
+import SignInScreen from './src/screens/auth/SignInScreen';
 
 export default function App() {
   return (
     <>
       <FlashMessage position={"bottom"}/>
-      <AppSafeView style={styles.container}>
-        <AppTextInput placeholder='Enter name'/>
-      </AppSafeView>
+      <SignInScreen />
     </>
   );
 }
