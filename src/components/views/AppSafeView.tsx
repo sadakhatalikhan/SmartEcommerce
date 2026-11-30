@@ -5,7 +5,7 @@ import { IS_ANDROID } from '../../constants/Constants'
 
 interface AppSafeViewProps {
     children: ReactNode,
-    style: ViewStyle
+    style?: ViewStyle
 }
 
 const AppSafeView: React.FC<AppSafeViewProps> = ({children, style}) => {

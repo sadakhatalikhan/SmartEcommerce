@@ -17,3 +17,25 @@
 
 ## Flash Message package installation
 1. npm install react-native-flash-message
+
+## Navigation Native installation
+1. npm install @react-navigation/native
+
+## Navigation screens and Safe area package installation
+1. npx expo install react-native-screens react-native-safe-area-context
+
+## Navigation stack installation
+1. npm install @react-navigation/stack
+
+## gesture handler and masked view package installation
+1. npx expo install react-native-gesture-handler @react-native-masked-view/masked-view
+
+## BottomTabsNavigator package installation
+1. npm install @react-navigation/bottom-tabs
+
+## Vector icons package installation
+1. npm install @expo/vector-icons
+
+npm install expo-font 
+
+npm install @reduxjs/toolkit react-redux;
